@@ -20,7 +20,10 @@ http://stackoverflow.com/questions/15560088/how-to-get-total-hours-spent-on-an-i
 https://developer.atlassian.com/jiradev/jira-platform/jira-architecture/database-schema#DatabaseSchema-Worklogs
 
 4. JIRA Timesheet Reports and Gadgets
+
 http://www.jiratimesheet.com/wiki/Overview.html
 
 
 5. Agile teams reporting using Jira API and R language – part 1
+
+https://www.kainos.pl/blog/agile-teams-reporting-using-jira-api-and-r-language-part-1/
